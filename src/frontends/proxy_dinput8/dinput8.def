@@ -1,0 +1,8 @@
+LIBRARY "dinput8"
+EXPORTS
+    DirectInput8Create=ProxyStub_DirectInput8Create @1
+    DllCanUnloadNow=ProxyStub_DllCanUnloadNow @2 PRIVATE
+    DllGetClassObject=ProxyStub_DllGetClassObject @3 PRIVATE
+    DllRegisterServer=ProxyStub_DllRegisterServer @4 PRIVATE
+    DllUnregisterServer=ProxyStub_DllUnregisterServer @5 PRIVATE
+    GetdfDIJoystick=ProxyStub_GetdfDIJoystick @6

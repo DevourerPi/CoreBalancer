@@ -1,0 +1,19 @@
+LIBRARY "version"
+EXPORTS
+    GetFileVersionInfoA=ProxyStub_GetFileVersionInfoA @1
+    GetFileVersionInfoByHandle=ProxyStub_GetFileVersionInfoByHandle @2
+    GetFileVersionInfoExA=ProxyStub_GetFileVersionInfoExA @3
+    GetFileVersionInfoExW=ProxyStub_GetFileVersionInfoExW @4
+    GetFileVersionInfoSizeA=ProxyStub_GetFileVersionInfoSizeA @5
+    GetFileVersionInfoSizeExA=ProxyStub_GetFileVersionInfoSizeExA @6
+    GetFileVersionInfoSizeExW=ProxyStub_GetFileVersionInfoSizeExW @7
+    GetFileVersionInfoSizeW=ProxyStub_GetFileVersionInfoSizeW @8
+    GetFileVersionInfoW=ProxyStub_GetFileVersionInfoW @9
+    VerFindFileA=ProxyStub_VerFindFileA @10
+    VerFindFileW=ProxyStub_VerFindFileW @11
+    VerInstallFileA=ProxyStub_VerInstallFileA @12
+    VerInstallFileW=ProxyStub_VerInstallFileW @13
+    VerLanguageNameA=ProxyStub_VerLanguageNameA @14
+    VerLanguageNameW=ProxyStub_VerLanguageNameW @15
+    VerQueryValueA=ProxyStub_VerQueryValueA @16
+    VerQueryValueW=ProxyStub_VerQueryValueW @17

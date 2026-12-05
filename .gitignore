@@ -427,3 +427,9 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# CoreBalancer CMake build and output directories
+/build*/
+/out/
+*.log
+
